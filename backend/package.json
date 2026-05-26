@@ -1,0 +1,21 @@
+{
+  "name": "recetas-chef-backend",
+  "version": "1.0.0",
+  "description": "Backend API para la aplicación de Recetas de Cocina",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.2",
+    "mysql2": "^3.22.3",
+    "nodemon": "^3.1.14"
+  },
+  "author": "CamiloVDev",
+  "license": "ISC",
+  "keywords": [],
+  "type": "commonjs"
+}
